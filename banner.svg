@@ -1,0 +1,53 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13261D"/>
+      <stop offset="55%" stop-color="#1D3A2C"/>
+      <stop offset="100%" stop-color="#152B21"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#E5B25D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#13261D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sprockets" x="0" y="0" width="45" height="24" patternUnits="userSpaceOnUse">
+      <rect x="14" y="6" width="17" height="11" rx="2.5" fill="#F4EFE6" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer film frame -->
+  <rect width="900" height="230" rx="18" fill="url(#bg)"/>
+  <rect width="900" height="230" rx="18" fill="url(#glow)"/>
+  <rect x="1" y="1" width="898" height="228" rx="17" stroke="#E5B25D" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- 35mm filmstrip bars -->
+  <rect x="0" y="0" width="900" height="26" rx="18" fill="#0E1B15" fill-opacity="0.65"/>
+  <rect x="0" y="204" width="900" height="26" rx="18" fill="#0E1B15" fill-opacity="0.65"/>
+  <rect x="18" y="1" width="864" height="24" fill="url(#sprockets)"/>
+  <rect x="18" y="205" width="864" height="24" fill="url(#sprockets)"/>
+
+  <!-- Subtle frame markings -->
+  <text x="48" y="54" fill="#E5B25D" fill-opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="3">
+    35MM · FRAME 01A · BUENOS AIRES, AR
+  </text>
+  <circle cx="844" cy="50" r="4" fill="#D95B43"/>
+  <text x="832" y="54" text-anchor="end" fill="#F4EFE6" fill-opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
+    REEL 2026
+  </text>
+
+  <!-- Main Title -->
+  <text x="48" y="116" fill="#F4EFE6" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="-0.5">
+    Saulo Fernández
+  </text>
+
+  <!-- Accent divider -->
+  <rect x="48" y="132" width="64" height="2.5" rx="1.25" fill="#D95B43"/>
+  <rect x="118" y="132" width="18" height="2.5" rx="1.25" fill="#E5B25D"/>
+
+  <!-- Subtitle -->
+  <text x="48" y="162" fill="#E8E1D3" fill-opacity="0.92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500" letter-spacing="0.4">
+    Full-Stack Developer · Frontend &amp; Web/Mobile Architecture · UTN
+  </text>
+  <text x="48" y="184" fill="#B9C8BE" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="0.5">
+    React · Next.js · Angular · React Native · Node.js · NestJS · MongoDB · Supabase
+  </text>
+</svg>
